@@ -1,0 +1,17 @@
+linear-gradient {
+    background: linear-gradient(90deg, #0d0d0d, #1a1a1a);
+}
+
+
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+.navbar-gradient {
+    background: linear-gradient(90deg, #000000, #1c1c1c);
+}
+
+
+
